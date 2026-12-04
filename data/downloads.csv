@@ -685,3 +685,5 @@ date,report_date,platform,daily_downloads,cumulative_total
 2026-12-02,2026-11-30,appstore,4,1059
 2026-12-02,2026-11-27,googleplay,4,8288
 2026-12-03,2026-11-28,googleplay,0,8288
+2026-12-04,2026-12-03,appstore,6,1065
+2026-12-04,2026-11-29,googleplay,1,8289
