@@ -8,3 +8,6 @@ fetched_on,month,platform,gross,net,transactions,refunds,basis,note
 2026-11-06,2026-10,appstore,792.00,685.92,8,0,reconciled,
 2026-11-06,2026-10,googleplay,722.76,604.42,7,0,estimate,Play earnings report not published yet (usually ~5th) — sum of 31 daily estimate rows
 2026-11-06,2026-10,huawei,0.00,0.00,0,0,estimate,net est. at 15% fee
+2026-12-06,2026-11,appstore,594.00,514.44,6,0,reconciled,
+2026-12-06,2026-11,googleplay,797.02,677.69,8,0,reconciled,fees -119 · tax 0 (USD ledger)
+2026-12-06,2026-11,huawei,0.00,0.00,0,0,estimate,no sales
