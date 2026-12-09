@@ -386,5 +386,8 @@ fetched_on,report_date,platform,gross,net,transactions,refunds,trials,basis,nati
 2026-12-09,2026-12-07,appstore,0.00,0.00,0,0,0,estimate,
 2026-12-08,2026-12-07,googleplay,0.00,0.00,0,0,0,estimate,
 2026-12-08,2026-12-07,huawei,0.00,0.00,0,0,0,estimate,
+2026-12-10,2026-12-08,appstore,0.00,0.00,0,0,0,estimate,
 2026-12-09,2026-12-08,googleplay,0.00,0.00,0,0,0,estimate,
 2026-12-09,2026-12-08,huawei,0.00,0.00,0,0,0,estimate,
+2026-12-10,2026-12-09,googleplay,0.00,0.00,0,0,0,estimate,
+2026-12-10,2026-12-09,huawei,0.00,0.00,0,0,0,estimate,
